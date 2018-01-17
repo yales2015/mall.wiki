@@ -149,7 +149,7 @@ answer:Harved
 }
 
 ```
-### （8）重设密码
+### （9）重设密码
 ### url:localhost:8080/user/reset_password
 ### body:
 ```json
@@ -162,6 +162,39 @@ passwordNew:123456
 {
   "status": 0,
   "msg": "密码更新成功"
+}
+失败：
+{
+  "status": 1,
+  "msg": "用户未登录"
+}
+```
+### （10）更新信息
+### url:localhost:8080/user/update_information
+```json
+email:804773699@qq.com
+phone:13817129389
+question:您的毕业学校是？
+answer:Harvard
+```
+### 返回:
+```json
+成功：
+{
+  "status": 0,
+  "msg": "更新个人信息成功",
+  "data": {
+    "id": 24,
+    "username": "yy",
+    "password": null,
+    "email": "804773699@qq.com",
+    "phone": "13817129389",
+    "question": "您的毕业学校是？",
+    "answer": "Harvard",
+    "role": null,
+    "createTime": null,
+    "updateTime": null
+  }
 }
 失败：
 {
