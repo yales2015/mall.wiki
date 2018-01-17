@@ -248,7 +248,7 @@ answer:Harvard
 }
 失败：
 {
-  "status": 1,
-  "msg": "用户未登录"
+  "status": 10,
+  "msg": "用户未登录,需要强制登录"
 }
 ```
