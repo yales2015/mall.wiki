@@ -24,4 +24,20 @@ password
     }
 }
 ```
-
+### （2）登出
+### url:localhost:8080/user/logout
+### 类型:post
+### body:
+### 返回:
+成功：
+```json
+{
+  "status": 0,
+  "msg": "登出成功"
+}
+```
+### （2）注册
+### url:localhost:8080/user/register
+### 类型:post
+### body:
+### 返回:
