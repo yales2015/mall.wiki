@@ -1,7 +1,6 @@
 ## 1.用户接口
 ### （1）登录
 ### url:localhost:8080/user/login
-### 类型:post
 ### body:
 username  
 password
@@ -26,7 +25,6 @@ password
 ```
 ### （2）登出
 ### url:localhost:8080/user/logout
-### 类型:post
 ### body:
 ### 返回:
 成功：
@@ -38,7 +36,6 @@ password
 ```
 ### （3）注册
 ### url:localhost:8080/user/register
-### 类型:post
 ### body:
 ```json
 username:test
@@ -68,7 +65,6 @@ email已存在：
 ```
 ### （4）检查用户名或邮箱是否有效
 ### url:localhost:8080/user/check_valid
-### 类型:post
 ### body:
 ```json
 value:
@@ -86,4 +82,71 @@ type:[username/email]
   "status": 1,
   "msg": "校验失败，不存在"
 }
+```
+### （5）获取用户信息
+### url:localhost:8080/user/get_user_info
+### body:
+### 返回:
+```json
+成功：
+{
+  "status": 0,
+  "data": {
+    "id": 1,
+    "username": "admin",
+    "password": "",
+    "email": "admin@happymmall.com",
+    "phone": "13800138000",
+    "question": "问题",
+    "answer": "答案",
+    "role": 1,
+    "createTime": 1478422605000,
+    "updateTime": 1491305256000
+  }
+}
+失败：
+{
+  "status": 1,
+  "msg": "用户未登陆，无法获取当前用户信息"
+}
+```
+### （6）获取用户密保问题
+### url:localhost:8080/user/forget_get_question
+### body:
+username
+### 返回:
+```json
+成功：
+{
+  "status": 0,
+  "data": "您的毕业学校是？"
+}
+失败：
+{
+  "status": 1,
+  "msg": "用户不存在"
+}
+```
+### （7）获取用户密保问题
+### url:localhost:8080/user/forget_check_answer
+
+### body:
+```json
+username:yy
+question:您的毕业学校是？
+answer:Harved
+```
+### 返回:
+```json
+成功：
+{
+  "status": 0,
+  "data": "bf24a647-1c73-4578-a6de-c1ecdc42f633"
+}
+失败：
+{
+  "status": 1,
+  "msg": "问题答案错误"
+}
+
 ```
