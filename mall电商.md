@@ -36,8 +36,35 @@ password
   "msg": "登出成功"
 }
 ```
-### （2）注册
+### （3）注册
 ### url:localhost:8080/user/register
 ### 类型:post
 ### body:
+```json
+username:test
+password:123456
+email:80422222@qq.com
+phone:13817222289
+question:您的毕业学校是？
+answer:Havard
+```
 ### 返回:
+```json
+成功：
+{
+  "status": 0,
+  "msg": "注册成功"
+}
+用户名已存在：
+{
+  "status": 1,
+  "msg": "用户名已存在"
+}
+email已存在：
+{
+  "status": 1,
+  "msg": "email已存在"
+}
+```
+
+
