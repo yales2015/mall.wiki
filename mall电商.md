@@ -66,5 +66,24 @@ email已存在：
   "msg": "email已存在"
 }
 ```
-
-
+### （4）检查用户名或邮箱是否有效
+### url:localhost:8080/user/check_valid
+### 类型:post
+### body:
+```json
+value:
+type:[username/email]
+```
+### 返回:
+```json
+校验成功：
+{
+  "status": 0,
+  "msg": "用户名存在"
+}
+校验失败：
+{
+  "status": 1,
+  "msg": "校验失败，不存在"
+}
+```
