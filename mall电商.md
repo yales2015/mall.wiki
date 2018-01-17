@@ -129,7 +129,6 @@ username
 ```
 ### （7）获取用户密保问题
 ### url:localhost:8080/user/forget_check_answer
-
 ### body:
 ```json
 username:yy
@@ -149,4 +148,25 @@ answer:Harved
   "msg": "问题答案错误"
 }
 
+```
+### （8）重设密码
+### url:localhost:8080/user/forget_check_answer
+### body:
+```json
+username:yy
+passwordNew:654321
+forgetToken:3d294bf2-f337-458b-b29e-14b8b009af20#Token从forget_check_answer返回值中获取
+```
+### 返回:
+```json
+成功：
+{
+  "status": 0,
+  "data": "修改密码成功"
+}
+失败：
+{
+  "status": 1,
+  "msg": "Token错误，请重新获取重置密码的Token"
+}
 ```
